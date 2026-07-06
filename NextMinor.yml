@@ -1,0 +1,20 @@
+trigger: none
+
+schedules:
+ - cron: '0 1 * * 0'
+   displayName: 'NextMinor Sunday build'
+   branches:
+     include:
+     - master
+   always: false
+    
+resources:
+  repositories:
+    - repository: templates
+      type: git
+      name: devopspipelinetemplates
+      ref: refs/heads/master
+      project: Produkt      
+
+extends:
+  template: nextminor-template.yml@templates

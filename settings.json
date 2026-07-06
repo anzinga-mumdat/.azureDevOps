@@ -1,0 +1,28 @@
+{
+    "name": "bde-package",
+    "appFolders": "app",
+    "testFolders": "",
+    "additionalCountries": "",
+    "dontCheckPrevious": false,
+    "appSourceCopMandatoryAffixes": [
+        "MuM PP"
+    ],
+    "versions": [
+        {
+            "version": "ci",
+            "artifact": "/OnPrem/27/w1/latest"
+        },
+        {
+            "version": "current",
+            "artifact": "/OnPrem/27/w1/latest"
+        },
+        {
+            "version": "nextmajor",
+            "artifact": "///w1/NextMajor"
+        },
+        {
+            "version": "nextminor",
+            "artifact": "///w1/NextMinor"
+        }
+    ]
+}
